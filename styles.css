@@ -16,6 +16,13 @@ main{padding:28px 0 48px}
 h1{font-size:30px;line-height:1.25;margin:0 0 8px}
 h2{font-size:21px;margin:32px 0 8px;padding-top:8px;border-top:1px solid var(--line)}
 .effective,.lead{color:var(--quiet)}
+.sms-demo{max-width:380px;margin:16px 0;padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--card);font-size:15px}
+.sms-demo p{margin:0 0 8px}
+.sms-demo-title{font-weight:700;font-size:17px}
+.sms-demo-label{color:var(--quiet);font-size:13px;margin-bottom:2px!important}
+.sms-demo-input{padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg)}
+.sms-demo-button{padding:10px;border-radius:8px;background:#1f6feb;color:#fff;text-align:center;font-weight:600}
+.sms-demo-terms{color:var(--quiet);font-size:13px;margin:0!important}
 .table{overflow-x:auto;margin:12px 0}
 table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
